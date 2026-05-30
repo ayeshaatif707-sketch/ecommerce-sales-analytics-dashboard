@@ -98,6 +98,6 @@ Tables Used:
 
 ## Author
 
-Muhammad Hamza
+Ayesha Atif
 
 Aspiring Data Analyst specializing in Power BI, Excel, Python Analytics, Forecasting, and Business Intelligence.
